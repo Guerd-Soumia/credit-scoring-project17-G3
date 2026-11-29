@@ -1,6 +1,8 @@
-# Credit Scoring Multi-Agent System
+﻿# Credit Scoring Multi-Agent System
 
-**Project 13 — Octroi Décentralisé de Crédit & Analyse de Solvabilité**
+**Live demo:** [Aura Credit Engine on Streamlit](https://credit-scoring-project-dm.streamlit.app/)
+
+**Project 13 â€” Octroi DÃ©centralisÃ© de CrÃ©dit & Analyse de SolvabilitÃ©**
 
 An AI-powered multi-agent system that evaluates creditworthiness by combining transaction fraud detection, borrower risk assessment, and a final rule-based decision model with LLM justification.
 
@@ -18,19 +20,19 @@ The system combines three agents coordinated through a unified decision pipeline
 
 ## System Architecture
 
-### Agent 1 — Transaction Fraud Detection (RNN / LSTM)
+### Agent 1 â€” Transaction Fraud Detection (RNN / LSTM)
 - Analyzes credit card transaction features.
 - Uses a Recurrent Neural Network (LSTM).
 - Detects potentially fraudulent transactions.
 - Produces a fraud probability score.
 
-### Agent 2 — Loan Default Prediction (Random Forest)
+### Agent 2 â€” Loan Default Prediction (Random Forest)
 - Analyzes borrower financial and demographic information.
 - Uses a Random Forest classifier.
 - Estimates the probability of loan default.
 - Applies a 50% risk threshold for its risk classification.
 
-### Agent 3 — Final Decision (Rules + Local LLM)
+### Agent 3 â€” Final Decision (Rules + Local LLM)
 - Reads the scores from Agent 1 and Agent 2.
 - Applies deterministic rules: if fraud > 50%, reject; if default > 50%, reject; otherwise approve.
 - Uses a local LLM (Llama 3.2 1B via Ollama) to generate a natural-language justification sentence.
@@ -74,5 +76,6 @@ The interface provides three main sections:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Guerd-Soumia/credit-scoring-project.git
-cd credit-scoring-project
+git clone https://github.com/Guerd-Soumia/credit-scoring-project17-G3.git
+cd credit-scoring-project17-G3
+
